@@ -58,9 +58,9 @@ I combine **technical leadership**, **architectural expertise**, and **business 
 
 ## 📊 GitHub Stats
 
-![Guillaume's GitHub Stats](https://github-readme-stats.vercel.app/api?username=gpoumarat&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gpoumarat&layout=compact)
+![Guillaume's GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=gpoumarat&show_icons=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show_icons=true&theme=default)
 
+[![My Skills](https://skillicons.dev/icons?i=cs,ts,js,vue,nuxtjs,vite,react,angular,dotnet,electron,express,github,git,gherkin,gulp,html,jquery,nextjs,npm,pinia,powershell,rabbitmq,redis,rider,sass,sentry,visualstudio,webstorm,workers,postgresql,nestjs,mongodb,tailwind,docker,windows,ubunu,nodejs,git,aws,gcp,azure,kubernetes,cloudflare)](https://skillicons.dev)
 ---
 
 ## 🏆 Certifications
