@@ -28,11 +28,11 @@ I combine **technical leadership**, **architectural expertise**, and **business 
 
 ## 🧩 Tech Stack
 
-**Frontend:** Vue.js, React, Angular  
-**Backend:** .NET Core, Node.js, Microservices Architecture  
-**Cloud & DevOps:** Azure, AWS, Docker, Kubernetes, GitHub Actions, Pulumi, Ansible  
-**Databases:** SQL Server, Azure Cosmos DB, Oracle  
-**Other Skills:** Service Fabric, CI/CD, Agile & Kanban, Shadow IT Management
+**Frontend:** Vue.js, React, Angular 
+**Backend:** .NET Core, Node.js, Javascript, Typescript, Microservices Architecture  
+**Cloud & DevOps:** Azure, AWS, GCP Docker, Kubernetes,Mesos Marathon,Azure Devops, GitHub Actions, Pulumi, Ansible  
+**Databases:** SQL Server, Azure Cosmos DB, Oracle, Postgres, Redis, ElasticSearch  
+**Other Skills:** Service Fabric, CI/CD, Agile & Kanban
 
 ---
 
@@ -58,8 +58,8 @@ I combine **technical leadership**, **architectural expertise**, and **business 
 
 ## 📊 GitHub Stats
 
-![Guillaume's GitHub Stats](https://github-readme-stats.vercel.app/api?username=guillaumepoumarat&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=guillaumepoumarat&layout=compact)
+![Guillaume's GitHub Stats](https://github-readme-stats.vercel.app/api?username=gpoumarat&show_icons=true&theme=default)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gpoumarat&layout=compact)
 
 ---
 
